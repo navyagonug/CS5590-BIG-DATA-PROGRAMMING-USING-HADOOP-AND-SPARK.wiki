@@ -69,7 +69,7 @@ In this program, An even number is found out by dividing it with '2'. If the rem
 The code is similar to first code. However, tokens are split character wise.  
 **Input**
 
-https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/ICP-2/DOCUMENTATION/input%203.png
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/ICP-2/DOCUMENTATION/input%203.png)
 
 **Output**
 ![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/ICP-2/DOCUMENTATION/output-3.PNG)
