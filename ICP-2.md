@@ -46,4 +46,26 @@ The **pom.xml ** file is modified in Intellij IDE. The xml file is as follows.
 </project>
 
 **Question: Counting the frequency of words in the given input with MapReduce algorithm.**
-Input: The input given is as follows in the given screenshot
+**Input: **The input given is as follows in the given screenshot
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/ICP-2/DOCUMENTATION/input%201.png)
+****Output****
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/ICP-2/DOCUMENTATION/output-1.PNG)
+
+Question:Counting the frequency of odd number and even numbers in the given input with MapReduce algorithm.
+**Input**
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/ICP-2/DOCUMENTATION/input%202.png)
+
+
+**Output**
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/ICP-2/DOCUMENTATION/output%202.PNG)
+
+Question:Using use case 1 Count the frequency of characters in the given input with MapReduce algorithm.
+**Input**
+
+https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/ICP-2/DOCUMENTATION/input%203.png
+
+**Output**
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/ICP-2/DOCUMENTATION/output-3.PNG)
+
+
+
