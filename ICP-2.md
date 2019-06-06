@@ -1,6 +1,6 @@
 **ICP 2**
 
-**PROBLEM STATEMENT **
+**PROBLEM STATEMENT**
 1.Counting the frequency of words in the given input with MapReduce algorithm.
 2.Counting the frequency of odd number and even numbers in the given input with MapReduce algorithm.
 (BONUS POINT) 3.Using use case 1 Count the frequency of characters in the given input with MapReduce algorithm.
