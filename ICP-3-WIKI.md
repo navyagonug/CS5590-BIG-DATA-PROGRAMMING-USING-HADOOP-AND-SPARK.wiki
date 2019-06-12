@@ -34,4 +34,17 @@ The **pom.xml ** file is modified in Intellij IDE. The xml file is as follows.
     </dependency>
 </dependencies>
 
-## APPROACH
+## APPROACH 
+The input files given are two(The names of files are m.txt and n.txt.) The screenshots for this are as follows
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/ICP-3/DOCUMENTATION/input%20m.PNG)
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/ICP-3/DOCUMENTATION/input%20n.PNG)
+
+The matrices are m and n present in given input files. The matrix m tuples are (i,j,mij) and the matrix n tuples are (j,k,njk). In Mapper phase key value pairs are formed as (i,k),(m,j,mij). These key-value pairs are passed to Reducer phase wherein this phase processes each key at a time. For each key it divides the values in two separate lists for m and n.
+
+The output file is as follows
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/ICP-3/DOCUMENTATION/output.PNG)
+
+## REFERENCES
+1. https://lendap.wordpress.com/2015/02/16/matrix-multiplication-with-mapreduce/
+2. https://stackoverflow.com/questions/9708427/hadoop-matrix-multiplication
