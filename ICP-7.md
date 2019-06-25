@@ -10,6 +10,10 @@ Write a document and include your CQL screen shots for the commands below. Use t
 ## DATASETS
 The following link is used to download and make use of datasets employees and books_entries.
 
+ https://umkc.box.com/s/nvp8gmyxg6ina8txhxr4zc1asmqxfawm
+***
+
+
 ## FEATURES
 Cassandra is installed on windows(Without using Datastax). Python and JDK are prerequisites that needs to be present on local machine before using cassandra. Python version must be 2.7. Later, Environment variables are added for both Cassandra and python. 
 
