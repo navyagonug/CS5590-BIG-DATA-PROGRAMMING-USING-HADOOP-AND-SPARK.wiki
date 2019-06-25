@@ -32,16 +32,16 @@ In order to load the given dataset, It is first important to create a keyspace a
 ### Query2: Display name and salary of all those employees who are **"clerks"**
 ![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/ICP-7/DOCUMENTATION/QUERY2.PNG)
 
-###Query3: Display name and jobtitles of employees whose hire date is december 17,1980.
+### Query3: Display name and jobtitles of employees whose hire date is december 17,1980.
 ![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/ICP-7/DOCUMENTATION/QUERY3.PNG)
 
-###Query4: Display name and annual salaries of employees.
+### Query4: Display name and annual salaries of employees.
 ![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/ICP-7/DOCUMENTATION/QUERY4.PNG)
 
-###Query5: Display department name and number of those whose department number is greater than or equak to 20.
+### Query5: Display department name and number of those whose department number is greater than or equak to 20.
 ![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/ICP-7/DOCUMENTATION/QUERY5.PNG)
 
-###Query6: Display name and salary of those employees whose salary is equal to 500
+### Query6: Display name and salary of those employees whose salary is equal to 500
 ![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/ICP-7/DOCUMENTATION/QUERY6.PNG)
 
 ## BONUS
