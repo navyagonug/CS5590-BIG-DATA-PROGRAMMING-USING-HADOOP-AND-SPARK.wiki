@@ -17,7 +17,7 @@ The following link is used to download and make use of datasets employees and bo
 ## FEATURES
 Cassandra is installed on windows(Without using Datastax). Python and JDK are prerequisites that needs to be present on local machine before using cassandra. Python version must be 2.7. Later, Environment variables are added for both Cassandra and python. 
 
-##APPROACH
+## APPROACH
 Open the command line interface, type in Cassandra, This starts the Cassandra interface. Now, Open a new command line prompt and type in 'cqlsh'. Following queries are then entered as follows.
 In order to load the given dataset, It is first important to create a keyspace and a table. The following are the screenshots that depicts the creation of keyspace bigdata and table employeen. Once the table is created, Loading of employee.csv file is done by using 'copy' command.
 
