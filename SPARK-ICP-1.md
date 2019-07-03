@@ -25,7 +25,8 @@ In the above code, A text file with few words is fed as an input. Based on the g
 ![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/MODULE-2/ICP-1/DOCUMENTATION/SCREENSHOTS/WORDCOUNTOUTPUT.PNG)
 
 ## QUESTION 2
-This code performs secondary sorting. The following screenshots depicts the source code and the input and output files. Secondary sorting is a technique where values are sorted in the reduce phase along with keys in Map-Reduce phase. 
+This code performs secondary sorting. The following screenshots depicts the source code and the input and output files. Secondary sorting is a technique where values are sorted in the reduce phase along with keys in Map-Reduce phase. In our code, Splitting of file is done using a ','. Input file is also provided accordingly. Followed by splitting of data, Mapping is also performed.  Partitioning and sorting of data is done in the following steps.
+1. Initially, Grouping of data is done based on composite key, Here the composite key is animal names. Once after the grouping is done, Sorting will be carried out. 
 
 ![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/MODULE-2/ICP-1/DOCUMENTATION/SCREENSHOTS/SORTING.PNG)
 
@@ -49,7 +50,7 @@ The same approach is used that is used in question 1. However, regular expressio
 ![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/MODULE-2/ICP-1/DOCUMENTATION/SCREENSHOTS/BONUS%20INPUT.PNG)
 
 ### OUTPUT
-https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/MODULE-2/ICP-1/DOCUMENTATION/SCREENSHOTS/BONUS%20OUTPUT.PNG
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/MODULE-2/ICP-1/DOCUMENTATION/SCREENSHOTS/BONUS%20OUTPUT.PNG)
 
 ## CONFIGURATIONS
 The build.sbt file has been configured and the following library dependencies have been added.
