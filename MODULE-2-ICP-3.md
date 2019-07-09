@@ -29,7 +29,10 @@ The file is successfully loaded into the folder 'saved' in the local machine
 
 ![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/MODULE-2/ICP-3/DOCUMENTATION/savedfile.PNG)
 
-### 3. 
+### 3. Duplicates can be identified by using count(*) > 1 in the having clause. Following is the query screenshot along with output. Fortunately, There are no duplicate records in the data set.
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/MODULE-2/ICP-3/DOCUMENTATION/duplicates.PNG)
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/MODULE-2/ICP-3/DOCUMENTATION/duplicates%20op.PNG)
 
 
 ### 4. A union operation is performed by initially dividing the data into two sets, One with care_options 'yes' and the other with care_options 'no'. Later a union operation is performed and the dataset is arranged based on country's name. The following shows the snippet of query used. 
