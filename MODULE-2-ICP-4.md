@@ -23,5 +23,13 @@ SS
 In this streaming code, environment variables paths of Spark and winutils are specified. A streamingcontext is used and a numerical number is specified which illustrates the time duration in which streaming is done. Directory name(In this case, log) is specified on which streaming needs to be performed. Finally, Map and reducebykey operations are performed. These map function splits the input data into a set of words and with reducebykey operation, WordCount is also performed on the log files that are already generated.
 
 2. Write a spark word count program of Spark Streaming received from a data server listening on a TCP socket. 
+The spark word count program is run in PySpark, The input on which word count is performed is given in the command prompt followed by the command **nc–l –p 9000** in the CLI. Here Spark Context is set and streaming context is set as well. Here Streaming of data will be performed with an interval of 5 seconds in between. Data stream will be created and will be connected to the host as well as the port number that is given. Finally, Splitting of the data is done into words and word count is performed using map and reduceByKey() functions. Below screenshots depicts the snippets of code as well as usage of netcat and the words that have been inputted via the CLI.  
+
+
+# REFERENCES
+
+1. https://hackernoon.com/how-to-log-in-apache-spark-f4204fad78a
+2. https://towardsdatascience.com/build-log-analytics-application-using-apache-spark-b5eeca1e53ba
+3. https://spark.apache.org/docs/2.1.0/api/python/pyspark.html
 
 
