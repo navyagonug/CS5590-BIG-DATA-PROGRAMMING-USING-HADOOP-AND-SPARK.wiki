@@ -17,6 +17,8 @@ Intellij IDE, scala plugin is used for this in-class programming. GraphFrames ar
 # CONFIGURATIONS
 build.sbt file is modified as follows in order to add GraphFrames.
 
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/MODULE-2/ICP-5/DOCUMENTATION/SCREENSHOTS/build.sbt.JPG)
+
 # APPROACH
 ## QUESTION 1 **Import the dataset as a csv file and create data framesdirectly on importthan create graph out of the data frame created.**
 For this, A CSV file that is already present in local machine (trips.csv and stations.csv) in this case is loaded and the dataframe is created. The following screeshot depicts the loading and creation of dataframe. 
