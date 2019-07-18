@@ -24,6 +24,19 @@ For this, A CSV file that is already present in local machine (trips.csv and sta
 
 ## QUESTION 2 Triangle Count
 Triangle count algorithm is widely used for social networking analysis. It is a community detection graph algorithm that is used to determine the number of triangles passing through each node in the graph.
+1. Initially a vertex is considered and its neighbour is selected.
+2. The selected neighbour neighbours are identified.
+3. The intersection of these neighbours list is found out and traingles count is made. 
 
 ## QUESTION 3 Find Shortest Paths w.r.t. Landmarks
+The shortest path is found out by using an in-built function with respect to landmarks. The following is the code snippet. 
 
+## QUESTION 4 Apply Page Rank algorithm on the dataset.
+Page Rank algorithm is an algorithm used by Google Search to rank websites in their search engine results. The PageRank algorithm outputs a probability distribution used to represent the likelihood that a person randomly clicking on links will arrive at any particular page. 
+
+## QUESTION 5 Save graphs generated to a file.
+The files which are vertices and edges are saved as follows in two different files in the form of CSV files.
+
+## BONUS
+## Apply BFS algorithm
+Breadth-first search is an algorithm for traversing or searching tree or graph data structures. It starts at the tree root, and explores all of the neighbor nodes at the present depth prior to moving on to the nodes at the next depth level.
