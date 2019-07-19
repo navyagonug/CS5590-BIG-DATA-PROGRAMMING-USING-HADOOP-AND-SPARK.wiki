@@ -17,11 +17,15 @@ Initially, A Spark Configuration and Spark Context as set. Later the Consumerkey
 
 Twitter4j library is used to integrate the application with Twitter services. With the help of OAuth support , The system properties are set for keys and access tokens.
 
-![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/TWITTER/DOCUMENTATION/2.JPG)
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/TWITTER/DOCUMENTATION/tokens.JPG)
 
 Spark Streaming is then created and TwitterUtils will make use of Twitter4j to get stream of twitter data. Using this TwitterUtils, Streaming of data is done. The extracted stream has a filter that only streams the data which begins with hashtag (Hashtags are quite popular among Twitter users)
 
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/TWITTER/DOCUMENTATION/twitterutils.JPG)
+
 Finally, Map and ReducebyKey operations are performed inorder to apply wordcount logic on the streamed data. 
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/TWITTER/DOCUMENTATION/mapreduce.JPG)
 
 ## DATASETS USED
 Here, There is no particular data is used. However, Permissions to collect data from Twitter and performing operations on it is done. 
