@@ -1,0 +1,56 @@
+# PROBLEM 3
+
+## OBJECTIVE
+The main objective of this question deals with performing Word-Count on Twitter data using Spark. 
+
+## APPROACH
+In order to collect Twitter data and to perform any actions over it, One must create a Twitter developer account. After creating an account and obtaining required permissions from Twitter, One is granted with permissions to have an access to Consumerkey and Access tokens. The following are is the screenshot for the tokens and keys generated and allowed to be used to access the Twitter data. 
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/TWITTER/DOCUMENTATION/KEYSANDTOKENS.png)
+
+Now that the access for Tweets is obtained, A Spark Streaming API is used which consumes the Twitter data and streams this data. Spark Streaming context connects to Twitter and Streams this data with a specified duration. The streamed data is then passed on which Map and Reduce Operations are performed by which wordcount is obtained on the data. In our code, We specifically collected Hashtags data from Tweets by using a filter. WordCount is then performed swiftly on this filtered hashtag data. 
+
+## WORKFLOW
+Initially, A Spark Configuration and Spark Context as set. Later the Consumerkey, ConsumerSecret, AccessToken, AccessSecretToken are passed as an array through arguments. 
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/TWITTER/DOCUMENTATION/1.JPG)
+
+Twitter4j library is used to integrate the application with Twitter services. With the help of OAuth support , The system properties are set for keys and access tokens.
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/TWITTER/DOCUMENTATION/2.JPG)
+
+Spark Streaming is then created and TwitterUtils will make use of Twitter4j to get stream of twitter data. Using this TwitterUtils, Streaming of data is done. The extracted stream has a filter that only streams the data which begins with hashtag (Hashtags are quite popular among Twitter users)
+
+Finally, Map and ReducebyKey operations are performed inorder to apply wordcount logic on the streamed data. 
+
+## DATASETS USED
+Here, There is no particular data is used. However, Permissions to collect data from Twitter and performing operations on it is done. 
+
+## CONFIGURATIONS
+Few library dependencies have been added to build.sbt file in order to enable Twitter data streaming. 
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/TWITTER/DOCUMENTATION/build.sbt.JPG)
+
+## PARAMETERS
+### INPUT
+The input data is Streamed Twitter data.
+
+### OUTPUT
+To obtain an output for this program, sbt shell is used and the keys and access tokens are passed as shown in the following screenshot. Once after these keys are passed, The program starts running, The hashtags are streamed and the output (wordcount) is generated as follows.
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/TWITTER/DOCUMENTATION/4.JPG)
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/TWITTER/DOCUMENTATION/5.JPG)
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/TWITTER/DOCUMENTATION6.JPG)
+
+### EVALUATION
+From the below screenshot, It is evident that the code runs smoothly and swiftly when it comes to streaming of data and generation of WordCount. Additionally, The time for the entire process is also quite less which makes the code efficient. 
+
+### CONCLUSION
+Streaming of Twitter data(Hashtags) and subsequent wordcount is successfully performed.
+
+### CONTRIBUTION
+We are a team of three and we worked collaboratively through out the lab assignment. Since, these questions are not exhaustive in nature, Each of us divided the problems and worked them out. Navya is responsible for collecting Twitter access tokens and for implementing the code. However, Every one of us have eloquent knowledge in every problem given. 
+
+
