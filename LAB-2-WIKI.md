@@ -57,4 +57,38 @@ Streaming of Twitter data(Hashtags) and subsequent wordcount is successfully per
 ### CONTRIBUTION
 We are a team of three and we worked collaboratively through out the lab assignment. Since, these questions are not exhaustive in nature, Each of us divided the problems and worked them out. Navya is responsible for collecting Twitter access tokens and for implementing the code. However, Every one of us have eloquent knowledge in every problem given. 
 
+# PROBLEM 4
+
+## OBJECTIVE
+The main objective of this problem is to perform pagerank on a graph by building a graph.
+
+## APPROACH 
+In this, Graphframes are used for creating a graph. Vertices are edges are created by deriving them from a given dataset. 
+
+## WORKFLOW
+Initally, A sparkcontext and configurations are set as shown below.
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/GRAPH/DOCUMENTATION/sparksession.JPG)
+
+For generation of graph, We have considered two different csv files from the provided datasets. The following screenshot depicts loading of two different datasets and creating dataframes.
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/GRAPH/DOCUMENTATION/loading.JPG)
+
+In order to generate a graph, One requires vertices and edges. We came up with a simple thought of creating graph by using groupid (unique values) as vertices and group1,group2 columns as edges from group-edges.csv file. The following cide snippet depicts the creation of vertices and edges.
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/GRAPH/DOCUMENTATION/verticesedges.JPG)
+
+As it can be seen from the above snippet, The groupid is renamed as id and the edges(group1,group2) are renamed as src and dst.
+
+After vertices and edges creation, Graph is created using GraphFrame as follows.
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/GRAPH/DOCUMENTATION/graph.JPG)
+
+Finally, PageRank is performed on the graph as shown below
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/GRAPH/DOCUMENTATION/pagerank.JPG)
+
+
+
+
 
