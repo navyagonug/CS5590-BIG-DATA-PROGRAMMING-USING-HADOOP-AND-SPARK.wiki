@@ -88,6 +88,39 @@ Finally, PageRank is performed on the graph as shown below
 
 ![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/GRAPH/DOCUMENTATION/pagerank.JPG)
 
+## DATASETS USED
+The following is link for the datasets that we have used for the purpose of graph creation. 
+For graph vertices, The following CSV file is used.
+https://www.kaggle.com/stkbailey/nashville-meetup#meta-groups.csv
+
+For, graph edges, The following CSV file is used.
+https://www.kaggle.com/stkbailey/nashville-meetup#group-edges.csv
+
+## PARAMETERS
+### INPUT
+Two CSV files are given as an input for forming graphs
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/GRAPH/DOCUMENTATION/graph.JPG)
+
+### OUTPUT 
+A graph is generated and **pagerank** algorithm is performed on it. 
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/GRAPH/DOCUMENTATION/pagerank.JPG)
+
+## EVALUATION
+A graph is successfully created with the help of graphframe and the pagerank is generated for both vertices and edges.
+
+## CONCLUSION
+Thus, Creation of graph using given datasets and performing specified algorithm is successful.
+
+## CONTRIBUTION
+We are a team of three and we worked collaboratively through out the lab assignment. Since, these questions are not exhaustive in nature, Each of us divided the problems and worked them out. Divya is responsible for creating the graphs and performing PageRank algorithm on it. However, Every one of us have eloquent knowledge in every problem given. 
+
+# QUESTION 4 (PART II)
+
+GraphX is Apache Spark API for creation of graphs. It is mainly used for distruibuted processing of graphs. For an instance, If there is a very large graph present with large number of vertices and edges, If these graphs are difficult to process on just a single machine, One can make use of GraphX in order to parallelize computations. In our case, Group ID is used for creating vertices and group1, group2 from group-edges.csv file is used for creating edges for these graphs.Finally, Graph is formed as it can be seen above. Using this evidently also provides high speed.
+
+
 
 
 
