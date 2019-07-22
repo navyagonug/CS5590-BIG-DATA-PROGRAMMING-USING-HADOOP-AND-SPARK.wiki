@@ -62,6 +62,178 @@ We are a team of three and we worked collaboratively through out the lab assignm
 ## CONCLUSION
 Time difference is present here and spark in Scala programs saves time and runs faster rather than the traditional map reduce program.
 
+
+# QUESTION 2
+
+## Objective-
+
+There are three datasets given. Using one of them, 
+
+   1. we need to create a spark dataframe and perform all the structtypes.
+
+   2. write 10 queries to show different patterns or operations on the dataset.
+
+   3. perform any 5 queries in Spark RDD’s and Spark Data Frames.
+
+## Datasets used-
+
+The following set of datasets are used for solving this problem.
+
+1.FIFA World Cup: https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv
+
+2.Kickstarter Projects: https://www.kaggle.com/kemical/kickstarter-projects
+
+3.Google-Landmarks Dataset: https://www.kaggle.com/google/google-landmarks-dataset
+
+## Workflow-
+
+## Part a -
+
+The basic code for creating a spark dataframe on a dataset involves importing a dataset using its corresponding location and defining the format of the file. Here, the dataset that is considered is related to FIFA WORLDCUP.
+
+The following snippet shows the code for creation of a spark dataframe and different structtypes for corresponding dataset.
+
+Here different fields are defined using keyword struct that helps in different queries.
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/C2.PNG?raw=true)
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/C3.PNG?raw=true)
+
+## Part b-
+
+QUERY 1: The following snippet shows a query which is used to display top countries which has maximum attendance. 
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/Q1.PNG?raw=true)
+
+The following snippet shows the output of the above query
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/OQ1.PNG?raw=true)
+
+QUERY 2: The following snippet shows a query which is used to show the number of times Italy is the winner.
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/Q2.PNG?raw=true)
+
+The following snippet shows the output of the above query
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/OQ2.PNG?raw=true)
+
+QUERY 3: The following snippet shows a query which is used to display the names of the countries which had a goal in the descending order along with year in which it occured.
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/Q3.PNG?raw=true)
+
+The following snippet shows the output of the above query
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/OQ3.PNG?raw=true)
+
+QUERY 4: The following snippet shows a query which is used to display the list of countries that had goals more than 50.
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/Q4.PNG?raw=true)
+
+The following snippet shows the output of the above query
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/OQ4.PNG?raw=true)
+
+QUERY 5: The following snippet shows a query which is used to show the number of matches that are played in that particular year.
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/Q5.PNG?raw=true)
+
+The following snippet shows the output of the above query
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/OQ5.PNG?raw=true)
+
+QUERY 6: The following snippet shows a query for performing a join operation on the datasets of players and matches combining few columns in each.
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/Q6.PNG?raw=true)
+
+The following snippet shows the output of the above query
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/OQ6.PNG?raw=true)
+
+QUERY 7: The following snippet shows a query that is used to list the count that a particular person is coach of a particular country. Here, the country selected is USA.
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/Q7.PNG?raw=true)
+
+The following snippet shows the output of the above query
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/OQ7.PNG?raw=true)
+
+QUERY 8: The following snippet shows a query that is used to show the number of matches played in a stadium along with the name if listed.
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/Q8.PNG?raw=true)
+
+The following snippet shows the output of the above query
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/OQ8.PNG?raw=true)
+
+QUERY 9: The following snippet shows a query that is used to list the name of the captains of all countries
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/Q9.PNG?raw=true)
+
+The following snippet shows the output of the above query
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/OQ9.PNG?raw=true)
+
+QUERY 10: The following snippet shows a query that is used to list all the data of the games played by Brazil in the year 1930
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/Q10.PNG?raw=true)
+
+The following snippet shows the output of the above query
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/OQ10.PNG?raw=true)
+
+## Part c-
+
+QUERY 1: The following snippet shows a query that is used to display the data relating to the particular year 1998 among the entire dataset. It consists of the code using dataframe and using datafeame-sql query.
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/RDD1.PNG?raw=true)
+
+The following snippet shows the output of the above query
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/ORDD1.PNG?raw=true)
+
+QUERY 2: The following snippet shows a query that is used to show the number of times a particular country is winner of the worldcup in the descending order.
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/RDD2.PNG?raw=true)
+
+The following snippet shows the output of the above query
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/ORDD2.PNG?raw=true)
+
+
+QUERY 3: The following snippet shows a query that is used to display the data of the countries which has a goal score of 89.
+
+![](![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/RDD3.PNG?raw=true))
+
+The following snippet shows the output of the above query
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/ORDD3.PNG?raw=true)
+
+QUERY 4: The following snippet shows a query that is used to display the maximum qualified teams in the worldcup.
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/RDD4.PNG?raw=true)
+
+The following snippet shows the output of the above query
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/ORDD4.PNG?raw=true)
+
+QUERY 5: The following snippet shows a query that is used to show the data of the countries that are in third place
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/RDD5.PNG?raw=true)
+
+The following snippet shows the output of the above query
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/ORDD5.PNG?raw=true)
+
+## CONTRIBUTIONS
+
+We are a team of three and we worked collaboratively through out the lab assignment. Since, these questions conists of various queries, each of us divided the problems and worked them out. As there are about 10 queries in part b - each of us has thorough discussion and understanding on the type of queries we have written. Niteesha is responsible for loading dataset and for implementing the code. Navya has executed about half the queries and Divya has executed the remaining half queries. This execution is done with brief understanding of each and every query by every one of us.
+
+## REFERENCES
+
+* https://medium.com/@mrpowers/manually-creating-spark-dataframes-b14dae906393
+
+* https://indatalabs.com/blog/convert-spark-rdd-to-dataframe-dataset
+
 # PROBLEM 3
 
 ## OBJECTIVE
