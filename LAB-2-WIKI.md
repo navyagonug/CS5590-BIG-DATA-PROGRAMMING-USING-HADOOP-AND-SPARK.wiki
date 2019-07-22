@@ -48,14 +48,18 @@ To obtain an output for this program, sbt shell is used and the keys and access 
 
 ![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/TWITTER/DOCUMENTATION6.JPG)
 
-### EVALUATION
+## EVALUATION
 From the below screenshot, It is evident that the code runs smoothly and swiftly when it comes to streaming of data and generation of WordCount. Additionally, The time for the entire process is also quite less which makes the code efficient. 
 
-### CONCLUSION
+## CONCLUSION
 Streaming of Twitter data(Hashtags) and subsequent wordcount is successfully performed.
 
-### CONTRIBUTION
+## CONTRIBUTION
 We are a team of three and we worked collaboratively through out the lab assignment. Since, these questions are not exhaustive in nature, Each of us divided the problems and worked them out. Navya is responsible for collecting Twitter access tokens and for implementing the code. However, Every one of us have eloquent knowledge in every problem given. 
+
+## REFERENCES
+1. https://gist.github.com/varadharajan/ac4d30e415ea050b7407102778891bba
+2. https://www.coursera.org/lecture/big-data-analysis/counting-common-friends-part-i-r5EmL
 
 # PROBLEM 4
 
@@ -115,6 +119,10 @@ Thus, Creation of graph using given datasets and performing specified algorithm 
 
 ## CONTRIBUTION
 We are a team of three and we worked collaboratively through out the lab assignment. Since, these questions are not exhaustive in nature, Each of us divided the problems and worked them out. Divya is responsible for creating the graphs and performing PageRank algorithm on it. However, Every one of us have eloquent knowledge in every problem given. 
+
+## REFERENCES
+1. https://docs.databricks.com/spark/latest/graph-analysis/graphframes/graph-analysis-tutorial.html
+2. https://docs.databricks.com/spark/latest/graph-analysis/graphframes/user-guide-scala.html
 
 # QUESTION 4 (PART II)
 
