@@ -224,6 +224,14 @@ The following snippet shows the output of the above query
 
 ![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/ORDD5.PNG?raw=true)
 
+## CONFIGURATIONS
+The following modifications has been made to build.sbt file
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/sbt.PNG)
+
+## CONCLUSION
+Thus usage of structtype and execution of various innovative and interesting queries has been successfully executed. 
+
 ## CONTRIBUTIONS
 
 We are a team of three and we worked collaboratively through out the lab assignment. Since, these questions conists of various queries, each of us divided the problems and worked them out. As there are about 10 queries in part b - each of us has thorough discussion and understanding on the type of queries we have written. Niteesha is responsible for loading dataset and for implementing the code. Navya has executed about half the queries and Divya has executed the remaining half queries. This execution is done with brief understanding of each and every query by every one of us.
