@@ -81,10 +81,6 @@ The following set of datasets are used for solving this problem.
 
 1.FIFA World Cup: https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv
 
-2.Kickstarter Projects: https://www.kaggle.com/kemical/kickstarter-projects
-
-3.Google-Landmarks Dataset: https://www.kaggle.com/google/google-landmarks-dataset
-
 ## Workflow-
 
 ## Part a -
