@@ -225,6 +225,18 @@ The following modifications has been made to build.sbt file
 
 ![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/QUERIES/DOCUMENTATION/sbt.PNG)
 
+## EVALUATION
+It is evident from above queries execution that Dataframes performance is far superior than RDD. Some key comparisions are as follows.
+
+Optimization :​​ Dataframe has in-built catalyst optimization where as RDD does not possess this.
+
+Type Safety :Dataframes gives runtime safety whereas RDD's provides compile time safety.
+
+Aggregation : ​​Aggregation is faster in Dataframe where as slower in RDD
+
+Garbage Collection : ​​Dataframe avoids garbage collection whereas RDD's succumbs to it. 
+
+
 ## CONCLUSION
 Thus usage of structtype and execution of various innovative and interesting queries has been successfully executed. 
 
