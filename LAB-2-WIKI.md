@@ -355,6 +355,8 @@ A graph is generated and **pagerank** algorithm is performed on it.
 
 ![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/GRAPH/DOCUMENTATION/pagerank.JPG)
 
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/LAB-2/GRAPH/DOCUMENTATION/graph.JPG)
+
 ## EVALUATION
 A graph is successfully created with the help of graphframe and the pagerank is generated for both vertices and edges.
 
