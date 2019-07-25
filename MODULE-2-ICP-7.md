@@ -65,6 +65,14 @@ In this code, Linear Regression is performed on a given CSV file. The number of 
 
 ![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/MODULE-2/ICP-7/DOCUMENTATION/linearregop3.PNG)
 
+## LOGISTIC REGRESSION
+Logistic regression is a statistical model that in its basic form uses a logistic function to model a binary dependent variable, although many more complex extensions exist. With respect to code, LogisticRegression is run on a fitted data. The data is taken from a CSV file that is already given. The output of this code delivers co-efficients, multi-nomial coefficients, and multi-nomial intercepts. 
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/MODULE-2/ICP-7/DOCUMENTATION/logistic1.PNG)
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/MODULE-2/ICP-7/DOCUMENTATION/logistic2.PNG)
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/MODULE-2/ICP-7/DOCUMENTATION/logisticop.PNG)
 
 # REFERENCES 
 1. https://www.tutorialspoint.com/pyspark/pyspark_mllib
