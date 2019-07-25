@@ -53,6 +53,17 @@ k-means is one of the most commonly used clustering algorithms that clusters the
 
 # REGRESSION
 1. Linear Regression
+In this code, Linear Regression is performed on a given CSV file. The number of maximum iterations are given(In this case, It is 10) and transformation is performed on data. The data is fit and the LinearRegression is run The generated output files include, number of iterations that took place, Residuals, RMSE(Root Mean Squared Error).
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/MODULE-2/ICP-7/DOCUMENTATION/linear1.PNG)
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/MODULE-2/ICP-7/DOCUMENTATION/linear2.PNG)
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/MODULE-2/ICP-7/DOCUMENTATION/linearregop1.PNG)
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/MODULE-2/ICP-7/DOCUMENTATION/linearregop2.PNG)
+
+![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/MODULE-2/ICP-7/DOCUMENTATION/linearregop3.PNG)
 
 
 # REFERENCES 
