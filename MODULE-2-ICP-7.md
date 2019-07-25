@@ -17,3 +17,11 @@ For this in-class programming, PySpark, A collaboration of Apache Spark and Pyth
 2. Spark is installed and environment variables has been configured.
 3. winutils is installed and is setup.
 4. Finally, pip is installed and all the necessary packages are configured in Pycharm IDE.
+
+# APPROACH 
+
+
+# REFERENCES 
+1. https://www.tutorialspoint.com/pyspark/pyspark_mllib
+2. https://towardsdatascience.com/building-a-linear-regression-with-pyspark-and-mllib-d065c3ba246a
+3. https://intellipaat.com/tutorial/spark-tutorial/machine-learning-with-pyspark-tutorial/
