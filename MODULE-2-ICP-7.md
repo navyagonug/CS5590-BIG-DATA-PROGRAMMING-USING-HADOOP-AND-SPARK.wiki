@@ -41,6 +41,8 @@ Decision trees are greedy algorithms that performs recursive binary partitioning
 
 ![](https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/blob/master/MODULE-2/ICP-7/DOCUMENTATION/decisionop.PNG)
 
+## RANDOM FOREST 
+Random forests or random decision forests are an ensemble learning method for classification, regression and other tasks that operates by constructing a multitude of decision trees at training time and outputting the class that is the mode of the classes or mean prediction of the individual trees.
 # CLUSTERING
 ## K-MEANS
 k-means is one of the most commonly used clustering algorithms that clusters the data points into a predefined number of clusters. As it can be seen from the code below, A CSV file on diabetics is loaded and an RDD is created. A vector is created for the sake of feature columns. Training is done and the model is fitted. Finally, Predictions are made and the cluster centers are displayed as shown. 
